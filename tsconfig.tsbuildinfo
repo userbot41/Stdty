@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/pomodorowidget.tsx","./src/components/splashscreen.tsx","./src/components/todowidget.tsx","./src/components/uploadview.tsx","./src/components/webpagereader.tsx","./src/types/notes.ts","./src/utils/exporthtml.ts","./src/utils/pdfconverter.ts","./src/utils/samplepdf.ts"],"version":"5.9.3"}
